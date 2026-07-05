@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dana Voss — Strength Coaching</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <nav>
+    <div class="wrap">
+      <div class="logo">Dana<span>Voss</span></div>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#results">Results</a>
+      </div>
+      <a href="#cta" class="nav-cta">Book assessment</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow mono">Currently accepting 4 new clients</div>
+      <h1>Train like it <em>actually</em> matters.</h1>
+      <p class="lead">Strength coaching for people done with generic gym plans and app-generated programs. One coach,
+        one plan, built around your body and your schedule.</p>
+      <div class="btn-row">
+        <a href="#cta" class="btn-primary">Book a free assessment</a>
+        <a href="#programs" class="btn-ghost">See how it works</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="pulse-divider wrap" id="pulse1">
+    <svg viewBox="0 0 1000 60" preserveAspectRatio="none">
+      <path class="pulse-path"
+        d="M0 30 L200 30 L230 30 L245 8 L262 52 L278 30 L310 30 L800 30 L825 30 L840 12 L857 48 L873 30 L900 30 L1000 30" />
+    </svg>
+  </div>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <div>
+        <div class="about-label mono">// The coach</div>
+        <h2>Dana Voss</h2>
+      </div>
+      <div>
+        <p>Six years coaching strength and conditioning, first in commercial gyms, now independently. I got tired of
+          watching people follow plans that weren't built for them — so I stopped writing those.</p>
+        <p style="margin-top: 16px;">Every program starts with a real assessment: your movement, your recovery, your
+          actual week — not a template with your name pasted on top.</p>
+        <div class="stat-row">
+          <div class="stat">
+            <span class="num mono">94</span>
+            <span class="label">clients coached</span>
+          </div>
+          <div class="stat">
+            <span class="num mono">6wk</span>
+            <span class="label">avg. to first PR</span>
+          </div>
+          <div class="stat">
+            <span class="num mono">220kg</span>
+            <span class="label">heaviest client pull</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="programs" id="programs">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Programs</h2>
+        <p>Three ways to work together, depending on how much hands-on support you want.</p>
+      </div>
+      <div class="program-grid">
+        <div class="card">
+          <span class="tag mono">01 · IN PERSON</span>
+          <h3>1:1 Coaching</h3>
+          <p>Weekly in-person sessions, fully programmed around your goals and schedule. Best for people who want a
+            coach in the room.</p>
+          <div class="price mono">from $220 / mo</div>
+        </div>
+        <div class="card">
+          <span class="tag mono">02 · REMOTE</span>
+          <h3>Remote Programming</h3>
+          <p>A written program delivered weekly, with video form checks and a async check-in call. Train anywhere, still
+            fully coached.</p>
+          <div class="price mono">from $140 / mo</div>
+        </div>
+        <div class="card">
+          <span class="tag mono">03 · NUTRITION</span>
+          <h3>Eating Framework</h3>
+          <p>Not a diet — a structure for how you eat around training, built to fit your life instead of replacing it.
+          </p>
+          <div class="price mono">from $90 / mo</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="pulse-divider wrap" id="pulse2">
+    <svg viewBox="0 0 1000 60" preserveAspectRatio="none">
+      <path class="pulse-path"
+        d="M0 30 L150 30 L180 30 L195 10 L212 50 L228 30 L260 30 L700 30 L725 30 L740 14 L757 46 L773 30 L800 30 L1000 30" />
+    </svg>
+  </div>
+
+  <section class="results" id="results">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Results</h2>
+        <p>A few words from people who showed up.</p>
+      </div>
+      <div class="quote-grid">
+        <div class="quote">
+          <p class="text">"I'd tried three apps before this. The difference is someone actually looking at how I move,
+            not just what I lift."</p>
+          <div class="who"><span>— Marek T.</span><span class="delta">+38kg squat / 9mo</span></div>
+        </div>
+        <div class="quote">
+          <p class="text">"First coach who adjusted the plan when my week actually fell apart, instead of making me feel
+            bad about it."</p>
+          <div class="who"><span>— Priya N.</span><span class="delta">14kg lost / 6mo</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="cta">
+    <div class="wrap">
+
+
+      <div class="cta-box">
+        <div>
+          <h2>Book a free assessment</h2>
+          <p>30 minutes, no pressure. We look at where you're starting and whether we're a fit to work together.</p>
+        </div>
+        <form id="assessmentForm" action="https://formspree.io/f/mgojdkpl" method="POST">
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="email" name="email" placeholder="Email" required>
+          <select name="goal" required>
+            <option value="" disabled selected>Main goal</option>
+            <option>Get stronger</option>
+            <option>Lose fat</option>
+            <option>Rehab / injury</option>
+            <option>Not sure yet</option>
+          </select>
+          <input type="hidden" name="_subject" value="New assessment request — Dana Voss Coaching">
+          <button type="submit">Request assessment</button>
+        </form>
+        <p id="formStatus"
+          style="display:none; margin-top: 14px; color: var(--accent); font-family: 'JetBrains Mono', monospace; font-size: 14px;">
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap" style="display: flex; justify-content: space-between; width: 100%;">
+      <span>Dana Voss Coaching</span>
+      <span class="mono">Portfolio case study — Hyperdevs</span>
+    </div>
+  </footer>
+
+  <script src="script.js">
+   
+  </script>
+
+</body>
+
+</html>
