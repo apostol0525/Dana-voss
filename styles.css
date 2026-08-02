@@ -8,6 +8,10 @@
     --border: #2A2F20;
   }
 
+  html {
+    scroll-behavior: smooth;
+  }
+
   * {
     margin: 0;
     padding: 0;
